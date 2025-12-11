@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>GUINO MIX｜メールアドレス確認完了</title>
+  <title>GUINO MIX メールアドレス確認</title>
   <style>
     :root {
       font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text",
@@ -11,68 +11,58 @@
       color-scheme: light;
     }
 
+    * {
+      box-sizing: border-box;
+    }
+
     body {
       margin: 0;
-      padding: 48px 20px;
-      background: #f5f5f7;
-      color: #1d1d1f;
-      text-align: center;                 /* ← 中央寄せ */
+      padding: 24px 16px;
+      min-height: 100vh;
+      background-color: #ffffff;
+      display: flex;
+      align-items: flex-start;
+      justify-content: center;
     }
 
     .container {
-      max-width: 600px;
-      margin: 0 auto;
-    }
-
-    .app-name {
-      font-size: 14px;
-      letter-spacing: 0.18em;
-      text-transform: uppercase;
-      color: #6e6e73;
-      margin-bottom: 12px;
+      width: 100%;
+      max-width: 440px;
+      margin-top: 56px;
     }
 
     h1 {
-      font-size: 28px;                    /* ← 少し大きく */
-      font-weight: 600;                   /* ← Apple標準 */
-      letter-spacing: -0.02em;            /* ← Appleの文字詰め */
-      margin: 0 0 20px;
+      font-size: 24px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      text-align: center;
+      margin: 0 0 16px;
+    }
+
+    .subtitle {
+      font-size: 15px;
+      color: #6e6e73;
+      text-align: center;
+      margin-bottom: 24px;
     }
 
     p {
-      font-size: 16px;
-      line-height: 1.9;                   /* ← 行間広め */
-      margin: 8px 0;
-      color: #3a3a3c;
-    }
-
-    .note {
-      margin-top: 24px;
       font-size: 14px;
-      color: #6e6e73;
-      line-height: 1.7;
+      line-height: 1.8;
+      color: #3a3a3c;
+      margin: 4px 0;
+      text-align: center;
     }
   </style>
 </head>
 <body>
   <main class="container">
-    <div class="app-name">GUINO MIX</div>
+    <h1>GUINO MIX メールアドレス確認</h1>
+    <p class="subtitle">メールアドレスの確認が完了しました。</p>
 
-    <h1>メールアドレスの確認が完了しました。</h1>
-
-    <p>
-      ご登録ありがとうございます。<br>
-      このタブ（画面）を閉じて、GUINO MIX アプリにお戻りください。
-    </p>
-
-    <p>
-      アプリでは、いま登録したメールアドレスとパスワードでログインできます。
-    </p>
-
-    <p class="note">
-      うまくログインできない場合は、アプリを一度終了してから再度開いて、
-      入力内容をもう一度ご確認ください。
-    </p>
+    <p>ご登録ありがとうございます。</p>
+    <p>このタブ（画面）を閉じて、GUINO MIX アプリにお戻りください。</p>
+    <p>アプリでは、いま登録したメールアドレスとパスワードでログインできます。</p>
   </main>
 </body>
 </html>

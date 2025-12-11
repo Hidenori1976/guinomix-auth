@@ -6,34 +6,79 @@
   <title>GUINO MIX｜メールアドレス確認完了</title>
   <style>
     :root {
-      font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial,
-        sans-serif;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text",
+        "Helvetica Neue", Arial, sans-serif;
       color-scheme: light;
     }
 
+    * {
+      box-sizing: border-box;
+    }
+
     body {
-      margin: 32px;
-      padding: 0;
-      background: #ffffff;
-      color: #222222;
-      font-size: 16px;
-      line-height: 1.8;
+      margin: 0;
+      padding: 32px 20px;
+      min-height: 100vh;
+      background: #f5f5f7;          /* Appleっぽい薄いグレー */
+      color: #1d1d1f;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .container {
+      max-width: 520px;
+      width: 100%;
+    }
+
+    .app-name {
+      font-size: 14px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: #6e6e73;
+      margin-bottom: 8px;
     }
 
     h1 {
-      font-size: 22px;
-      margin-bottom: 16px;
+      font-size: 26px;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      margin: 0 0 16px;
     }
 
     p {
+      font-size: 15px;
+      line-height: 1.8;
       margin: 4px 0;
+      color: #3a3a3c;
+    }
+
+    .primary {
+      margin-top: 16px;
+    }
+
+    .note {
+      margin-top: 20px;
+      font-size: 13px;
+      color: #6e6e73;
     }
   </style>
 </head>
 <body>
-  <h1>メールアドレスの確認が完了しました</h1>
-  <p>GUINO MIX へのご登録ありがとうございます。</p>
-  <p>このタブ（画面）を閉じて、GUINO MIX アプリにお戻りください。</p>
-  <p>登録したメールアドレスとパスワードでログインできます。</p>
+  <main class="container">
+    <div class="app-name">GUINO MIX</div>
+    <h1>メールアドレスの確認が完了しました。</h1>
+    <p class="primary">
+      ご登録ありがとうございます。<br />
+      このタブ（画面）を閉じて、GUINO MIX アプリにお戻りください。
+    </p>
+    <p>
+      アプリでは、いま登録したメールアドレスとパスワードでログインできます。
+    </p>
+    <p class="note">
+      うまくログインできない場合は、アプリを一度終了してから再度開き、
+      入力内容をもう一度ご確認ください。
+    </p>
+  </main>
 </body>
 </html>
